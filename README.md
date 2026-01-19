@@ -1,16 +1,21 @@
-## Hi there 👋
+# Victor Ikeokoro 👋
 
-<!--
-**victorikeokoro99/victorikeokoro99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA / Test Automation Engineer  
+Playwright • TypeScript • Appium • iOS & Android • CI/CD
 
-Here are some ideas to get you started:
+## 🔧 What I Do
+- Build scalable test automation frameworks (UI, API, Mobile)
+- Migrate legacy frameworks (WebDriverIO → Playwright)
+- Design CI pipelines for reliable test execution
+- Reduce flakiness in large mobile test suites
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+- Playwright E2E Framework (UI + API)
+- Mobile Automation (iOS & Android)
+- REST Assured / API Testing Framework
+
+## 🧰 Tech Stack
+Playwright | TypeScript | Node.js | Appium | XCUITest | Espresso | GitHub Actions | Docker
+
+## 📫 Contact
+- LinkedIn: …
