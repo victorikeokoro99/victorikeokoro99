@@ -17,5 +17,6 @@ Playwright • TypeScript • Appium • iOS & Android • CI/CD
 ## 🧰 Tech Stack
 Playwright | TypeScript | Node.js | Appium | XCUITest | Espresso | GitHub Actions | Docker
 
-## 📫 Contact
-- LinkedIn: …
+## 📫 Portfolio
+[View Portfolio](https://personal-portfolio-seven-rho-77.vercel.app/)
+
